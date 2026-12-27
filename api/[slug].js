@@ -6,6 +6,7 @@ import connections from '../routes/connections.js';
 import david from '../routes/david.js';
 import ghlTags from '../routes/ghl-tags.js';
 import invite from '../routes/invite.js';
+import listApp from '../routes/list-app.js';
 import notificationWorker from '../routes/notification-worker.js';
 import notifications from '../routes/notifications.js';
 import oauth from '../routes/oauth.js';
@@ -24,6 +25,7 @@ const routes={
  david,
  'ghl-tags':ghlTags,
  invite,
+ 'list-app':listApp,
  'notification-worker':notificationWorker,
  notifications,
  oauth,
